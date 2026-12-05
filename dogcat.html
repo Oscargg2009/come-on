@@ -1,0 +1,34 @@
+<html>
+
+<head><script src=cache.js></script>
+
+</head>
+
+<body>
+<img src="question.jpg" onclick="CreateAnimalChien()">
+<script>if (GetCookie('animal')='chien') {document.write('<img src=chien.jpg>')}</script>
+
+  <div id="d1">
+  Look at this dog... cute isn't it ?
+	<img src=corgy.webp width=100 onclick ="Cache('d1')">
+  </div> 
+  <div id="d2">
+  The most magnificent cat in the world
+	<img src=cat.jpg width=100 onclick ="Cache('d1')">
+  </div> 
+  
+ <INPUT type=button id="b1" value="Hide 1" onclick="Cache('d1')"></INPUT> 
+ <INPUT type=button id="b1" value="Hide 2" onclick="Cache('d2')"></INPUT> 
+ 
+ 
+ <form name="qcm1"> 
+ <b><i><u>Question: How many Champions League does have PSG?</b></i></u><BR> 
+ <input type=radio name="choix">0 I guess</input> 
+ <input type=radio name="choix">Two for sure</input> 
+ <input type=button value="check" 
+   onclick="if (document.qcm1.choix[1].checked) {document.body.InsertAdjacentHTML('beforeend','<img src=cat.jpg width=100 onclick>')}  
+     else {alert('Are you kidding me ?')};" >
+ </input> 
+ 
+ </body>
+ </html>
